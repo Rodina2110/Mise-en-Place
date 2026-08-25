@@ -1,0 +1,20 @@
+{
+    "logo":{
+        "title": "Mise en Place",
+        "href": "/"
+    },
+    "links":[
+        {
+            "title": "Recipes",
+            "href": "/"
+        },
+        {
+            "title": "Seasonal",
+            "href": "/"
+        },
+        {
+            "title": "Techniques",
+            "href": "/"
+        }
+    ]
+}
