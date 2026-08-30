@@ -33,13 +33,20 @@ const Featured: React.FC<FeaturedProps> = ({ recipe }) => {
           </p>
         </div>
         <div className="text-[#F5F0E8] opacity-60 flex gap-5 text-sm mb-6">
-            <span className="">{recipe.prepTimeMinutes + recipe.cookTimeMinutes} min</span>
-            <span>.</span>
-            <span>Serves 4</span>
-            <span>.</span>
-            <span>{recipe.difficulty}</span>
+          <span className="">
+            {recipe.prepTimeMinutes + recipe.cookTimeMinutes} min
+          </span>
+          <span>.</span>
+          <span>Serves {recipe.servings}</span>
+          <span>.</span>
+          <span>{recipe.difficulty}</span>
         </div>
-        <Link href={`/${recipe.id}`} className="bg-[#F5F0E8] text-[#2D4A35] px-6 py-3 text-sm font-semibold rounded-sm transition-opacity duration-300 hover:opacity-85">View Recipe</Link>
+        <Link
+          href={`/${recipe.id}`}
+          className="bg-[#F5F0E8] text-[#2D4A35] px-6 py-3 text-sm font-semibold rounded-sm transition-opacity duration-300 hover:opacity-85"
+        >
+          View Recipe
+        </Link>
       </div>
     </div>
   );

@@ -10,14 +10,14 @@ const Navbar:React.FC<NavbarProps> = ({data}) => {
         <div>
           <Link className={`text-2xl font-display font-semibold tracking-tight text-[#2D4A35] font-`} href={data.logo.href}>{data.logo.title}</Link>
         </div>
-        <div className={`flex items-center text-sm font-medium gap-8`}>
+        <div className={`hidden md:flex items-center text-sm font-medium gap-8`}>
           
           {data.links.map((link, index)=>{
             return (<Link className={`text-[#6B6355]`} key={index} href={link.href}>{link.title}</Link>)
           })}
         </div>
         <div>
-          <button className={`bg-[#2D4A35] font-medium rounded-sm h-9 text-sm text-white px-4  `}>Submit Recipe</button>
+          <button className={`bg-[#2D4A35] font-medium rounded-sm  py-2 text-sm text-white px-4  `}>Submit Recipe</button>
         </div>
     </div>
   )

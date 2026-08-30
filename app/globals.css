@@ -6,6 +6,9 @@
   --font-display: "Fraunces", Georgia, serif;
   --font-body: "Outfit", system-ui, sans-serif;
 }
+body{
+  background-color: #F5F0E8;
+}
 /* 
 :root {
   --background: #ffffff;
