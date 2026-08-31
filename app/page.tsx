@@ -11,7 +11,6 @@ export default async function Home() {
 
   return (
     <>
-    <Navbar data={NavbarData}/>
     <Featured recipe={recipes[6]}/>
     {/* <RecipeCard recipe={recipes[0]}/> */}
     {/* <CardsTemplate recipes={recipes}/> */}

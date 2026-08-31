@@ -1,23 +1,19 @@
 import { recipe } from "@/app/types/recipeTypes";
 import Link from "next/link";
 import React from "react";
+import BackgroundImage from "../atoms/BackgroundImage";
+import Mark from "../atoms/Mark";
 interface FeaturedProps {
   recipe: recipe;
 }
 const Featured: React.FC<FeaturedProps> = ({ recipe }) => {
   console.log(recipe.image);
   return (
-    <div
-      className={`w-full text-white bg-cover bg-center h-full`}
-      style={{ backgroundImage: `url(${recipe.image})` }}
-    >
+    <BackgroundImage image={recipe.image}>
       <div className={`bg-black/40 px-8 md:px-16 py-16`}>
         <div className={`max-w-xl `}>
-          <p
-            className={`text-xs w-fit bg-[#B05C3A] tracking-widest uppercase font-medium mb-4 px-2 py-1 rounded-sm text-white`}
-          >
-            Recipe of the Week
-          </p>
+          <Mark>Recipe of the Week</Mark>
+
           <h1
             className={`text-[#F5F0E8] font-display text-5xl md:text-6xl font-semibold leading-none mb-4`}
           >
@@ -42,13 +38,13 @@ const Featured: React.FC<FeaturedProps> = ({ recipe }) => {
           <span>{recipe.difficulty}</span>
         </div>
         <Link
-          href={`/${recipe.id}`}
+          href={`/recipes/${recipe.id}`}
           className="bg-[#F5F0E8] text-[#2D4A35] px-6 py-3 text-sm font-semibold rounded-sm transition-opacity duration-300 hover:opacity-85"
         >
           View Recipe
         </Link>
       </div>
-    </div>
+    </BackgroundImage>
   );
 };
 

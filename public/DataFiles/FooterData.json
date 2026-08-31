@@ -1,0 +1,21 @@
+{
+    "logo":{
+        "title": "Mise en Place",
+        "href": "/"
+    },
+    "text": "Recipes for the considered cook - 2026",
+    "links":[
+        {
+            "title": "Privacy",
+            "href": "/"
+        },
+        {
+            "title": "Contact",
+            "href": "/"
+        },
+        {
+            "title": "Newsletter",
+            "href": "/"
+        }
+    ]
+}

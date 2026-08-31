@@ -1,5 +1,5 @@
 import React from 'react'
-import { NavData } from '../../types/navbarTypes';
+import { NavData } from '../../types/nav_FooterTypes';
 import Link from 'next/link';
 interface NavbarProps{
     data: NavData
