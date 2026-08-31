@@ -16,10 +16,10 @@ const ImageContainer: React.FC<ImageContainerProps> = ({
 
     <div>
       <div className={`relative w-full top-3 left-3 `}>
-        <div className="absolute flex gap-0.5">
+        <div className="absolute flex gap-0.5 flex-wrap pr-3">
           {tags.map((tag: string, index) => {
           return (
-              <Tag key={index} tag={tag} />
+              <Tag classes="bg-[#F5F0E8]" key={index} tag={tag} />
           );
         })}  
         </div>

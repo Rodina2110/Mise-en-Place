@@ -1,9 +1,10 @@
-
+"use client"
 import { recipe } from '@/app/types/recipeTypes';
 import React from 'react'
 import ImageContainer from '../molecules/ImageContainer';
 import CardInformation from '../molecules/CardInformation';
 import { useRouter } from 'next/navigation';
+
 interface recipeCardProps{
     recipe: recipe
 }
